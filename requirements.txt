@@ -1,0 +1,12 @@
+# 周末 1 需要的
+lightgbm==4.5.0
+pandas==2.2.3
+scikit-learn==1.5.2
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+redis==5.2.1
+# 周末 2 起需要的（先装上也无妨）
+confluent-kafka==2.6.1
+# 周末 4 压测用
+locust==2.32.4
