@@ -38,3 +38,4 @@ uvicorn src.serving.app:app --reload
 - [ ] Phase 2: Kafka producer (synthetic transactions) + consumer     ← weekend 2
 - [ ] Phase 3: real-time sliding-window features in Redis, end-to-end wiring ← weekend 3
 - [ ] Phase 4: LLM triage layer (RAG + eval harness), load testing    ← weekend 4
+# CS6601
